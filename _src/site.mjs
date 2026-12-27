@@ -8,7 +8,7 @@ export default {
   home: {
     title: 'Mahbubul Hasan · Independent App Developer',
     description:
-      'Mahbubul Hasan is an independent developer making focused, well-crafted apps for iPhone, including DailyKit and Bookify.',
+      'Mahbubul Hasan is an independent developer making focused, well-crafted apps for iPhone, including DailyKit, Bookify and NetGood.',
     eyebrow: 'Independent app developer',
     headline: 'Hi, I’m Mahbubul Hasan.',
     intro:
@@ -17,7 +17,7 @@ export default {
 
   contact: {
     title: 'Contact & Support',
-    description: 'Get help with DailyKit, Bookify and other apps by Mahbubul Hasan.',
+    description: 'Get help with DailyKit, Bookify, NetGood and other apps by Mahbubul Hasan.',
     intro:
       'Need help with one of my apps? Send an email and include the app name, your device model, iOS version, and a short description of the issue.',
   },

@@ -54,6 +54,11 @@ const apps = rawApps.map((app) => {
   const screenshotList = (app.screenshots ?? []).flatMap((s) => {
     const file = join(ROOT, dir, s.file);
     if (!existsSync(file)) {
+      if (s.placeholder) {
+        // Shown as a labeled empty slot until the image is added.
+        warnings.push(`${app.slug}: screenshot ${dir}/${s.file} not found, showing a "${s.placeholder}" placeholder`);
+        return [{ placeholder: s.placeholder }];
+      }
       warnings.push(`${app.slug}: screenshot ${dir}/${s.file} not found, skipped`);
       return [];
     }

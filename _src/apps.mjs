@@ -293,4 +293,144 @@ export default [
       ],
     },
   },
+
+  // ── NetGood ────────────────────────────────────────────────────────────────
+  {
+    slug: 'netgood',
+    name: 'NetGood',
+    fullName: 'NetGood',
+    tagline: 'Score your day. Become better daily.',
+    eyebrow: 'Self-improvement app for iPhone',
+    description:
+      'Log good deeds, resisted temptations and mistakes to score each day toward a goal, keep your streak, and plan your week. For iPhone with iOS 26 or later.',
+    metaDescription:
+      'NetGood is an iPhone app for self-improvement: score your day with good deeds, resisted temptations and mistakes, keep a streak, and plan your week.',
+    appStoreUrl: '#', // Placeholder until App Store approval: replace with the real App Store link.
+
+    // Matches the app's default "Ocean" theme (dark variant) on the site's dark base.
+    theme: {
+      scheme: 'dark',
+      bg: '#070914',
+      surface: '#111625',
+      text: '#f7fbff',
+      muted: 'rgba(247, 251, 255, 0.72)',
+      line: 'rgba(255, 255, 255, 0.12)',
+      accent: '#22d3ee',
+      onAccent: '#03131d',
+      ink: '#22d3ee',
+      legalInk: '#0a6f87',
+      heading: 'Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+      hero:
+        'radial-gradient(circle at top right, rgba(34, 211, 238, 0.24), transparent 34rem), linear-gradient(160deg, #0a3f4f 0%, #071626 45%, #070914 100%)',
+    },
+
+    // Until each file exists in assets/apps/netgood/, a labeled placeholder slot is shown.
+    screenshots: [
+      { file: 'screenshot-1.jpg', placeholder: 'Today score', alt: 'NetGood Today screen showing the daily score.' },
+      { file: 'screenshot-2.jpg', placeholder: 'Weekly plan', alt: 'NetGood stacked weekly planner.' },
+      { file: 'screenshot-3.jpg', placeholder: 'History', alt: 'NetGood History screen.' },
+      { file: 'screenshot-4.jpg', placeholder: 'Themes', alt: 'NetGood color themes.' },
+    ],
+
+    features: [
+      { title: 'Score your day', text: 'Log good deeds (+1), resisted temptations (+1) and mistakes (−1) to build a daily score toward your goal.' },
+      { title: 'Plan your week', text: 'Plan tasks across the week in a stacked weekly planner. Each completed task adds +1 to your score.' },
+      { title: 'Build a streak', text: 'Keep your streak going, look back in History and Insights, and pick from 6 color themes.' },
+    ],
+
+    // Shown under NetGood on /contact#netgood.
+    faq: [
+      { q: 'How does scoring work?', a: 'Each good deed you log adds +1, each temptation you resist adds +1, and each mistake subtracts 1. Completing a planned task also adds +1. Together they make your score for the day, which you work toward your daily goal.' },
+      { q: 'How do I plan tasks and move them between days?', a: 'Use the stacked weekly planner to add tasks to any day of the week, and move a task to another day if your plans change. When you complete a planned task, it adds +1 to that day’s score.' },
+      { q: 'Can I change the colors?', a: 'Yes. NetGood includes 6 color themes. You can choose one in Settings.' },
+      { q: 'Where is my data stored?', a: 'Only on your iPhone. NetGood has no account, no sign-up and no servers, and nothing you enter is collected or sent anywhere.' },
+      { q: 'What happens if I delete the app?', a: 'Deleting NetGood deletes all of its data from your device. NetGood keeps no copy on any server.' },
+    ],
+
+    privacy: {
+      updated: '2026-12-27',
+      sections: [
+        { heading: 'Overview', body: [
+          `NetGood is a self-improvement app for iPhone, made by Mahbubul Hasan, an independent developer in Bangladesh ("I", "me"). This policy explains what happens to the information you enter in NetGood.`,
+          `In short: everything you enter stays on your device. NetGood does not collect, share or sell any data.`,
+        ] },
+        { heading: 'Information Stored on Your Device', body: [
+          `The good deeds, resisted temptations, mistakes, scores, goals, streaks, planned tasks and settings (such as your color theme) that you enter or choose in NetGood are stored only on your device.`,
+          `NetGood has no account and no sign-up, and it does not use any servers. Your data is never sent to me or to anyone else.`,
+        ] },
+        { heading: 'Information Collected', body: [
+          `None. NetGood does not collect any personal information or usage data.`,
+          `If you contact me by email, I use your email address and message only to reply to you.`,
+        ] },
+        { heading: 'Analytics, Tracking and Advertising', body: [
+          { list: [
+            `NetGood does not include analytics.`,
+            `NetGood does not track you across other companies' apps or websites.`,
+            `NetGood does not show ads.`,
+            `NetGood does not include any third-party SDKs.`,
+          ] },
+        ] },
+        { heading: 'Sharing and Selling', body: [
+          `Because NetGood collects nothing, there is nothing to share or sell. I do not share or sell your data.`,
+        ] },
+        { heading: 'Purchases', body: [
+          `NetGood has no in-app purchases at this time.`,
+        ] },
+        { heading: 'Data Retention and Deletion', body: [
+          `Your data stays on your device until you delete it. Deleting the app deletes all of its data. Because I do not hold copies, there is nothing stored on my side to delete.`,
+          `If you email me, I keep the email only as long as needed to help you. Ask me and I will delete it.`,
+        ] },
+        { heading: "Children's Privacy", body: [
+          `NetGood is not directed at children under 13, and I do not knowingly collect personal information from children. If you believe a child has sent me personal information by email, contact me and I will delete it.`,
+        ] },
+        { heading: 'Changes to This Policy', body: [
+          `If NetGood adds in-app purchases, sync, or anything else that changes how your information is handled, I will update this policy before that change is released. The current version will always be on this page with its "Last updated" date.`,
+        ] },
+        { heading: 'Contact', body: [
+          `Questions about this policy? Visit the <a href="/contact#netgood">NetGood support page</a> or email me at {email}.`,
+        ] },
+      ],
+    },
+
+    terms: {
+      updated: '2026-12-27',
+      sections: [
+        { heading: 'About These Terms', body: [
+          `These terms apply to your use of NetGood, made by Mahbubul Hasan ("I", "me"). By downloading or using NetGood, you agree to them. If you do not agree, please do not use the app.`,
+        ] },
+        { heading: 'License', body: [
+          `NetGood is licensed to you, not sold, through Apple's App Store under Apple's <a href="${APPLE_EULA}">Licensed Application End User License Agreement</a> (the "Standard EULA"). You may use NetGood on Apple devices that you own or control, as the Standard EULA allows. These terms add to the Standard EULA. If the two conflict, the Standard EULA applies.`,
+        ] },
+        { heading: 'Acceptable Use', body: [
+          `You agree to:`,
+          { list: [
+            `use NetGood only for lawful purposes;`,
+            `not copy, modify, or reverse engineer the app, except where the law or the Standard EULA allows it;`,
+            `not interfere with the app's normal operation.`,
+          ] },
+        ] },
+        { heading: 'Your Data', body: [
+          `Everything you enter in NetGood is stored only on your device, and you are responsible for it. Deleting the app deletes all of its data.`,
+        ] },
+        { heading: 'Future Paid Features', body: [
+          `NetGood has no in-app purchases at this time. If paid features are added in a future update, they will be offered through Apple's in-app purchase system and will follow Apple's <a href="${APPLE_EULA}">Standard EULA</a> and App Store terms. These terms will be updated before any paid feature is released.`,
+        ] },
+        { heading: 'No Warranty', body: [
+          `NetGood is provided "as is" and "as available", without warranties of any kind, to the fullest extent allowed by law. I do not promise that the app will be error-free or always available. NetGood is a self-improvement tool and does not provide medical, mental health or other professional advice.`,
+        ] },
+        { heading: 'Limitation of Liability', body: [
+          `To the fullest extent allowed by law, I am not liable for any indirect, incidental, special, or consequential damages, or for any loss of data, arising from your use of NetGood. Some places do not allow these limits, so they may not apply to you.`,
+        ] },
+        { heading: 'Changes to the App and These Terms', body: [
+          `I may update, change, or discontinue features of NetGood at any time. I may also update these terms. The current version will always be on this page with its "Last updated" date. If you keep using NetGood after a change, you accept the updated terms.`,
+        ] },
+        { heading: 'Governing Law', body: [
+          `These terms are governed by the laws of Bangladesh. This does not take away any rights you have under the consumer laws of the country where you live.`,
+        ] },
+        { heading: 'Contact', body: [
+          `Questions about these terms? Visit the <a href="/contact#netgood">NetGood support page</a> or email me at {email}.`,
+        ] },
+      ],
+    },
+  },
 ];

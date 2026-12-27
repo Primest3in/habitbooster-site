@@ -140,7 +140,11 @@ export function appPage(ctx, app) {
   const shots = app.screenshotList.length
     ? `<div class="shots" style="--shots:${app.screenshotList.length}" role="list" aria-label="${esc(app.name)} screenshots">
         ${app.screenshotList
-          .map((s, i) => `<img role="listitem" src="${esc(s.url)}" width="${s.width}" height="${s.height}" alt="${esc(s.alt)}" ${i > 1 ? 'loading="lazy"' : ''} decoding="async">`)
+          .map((s, i) =>
+            s.placeholder
+              ? `<div role="listitem" class="shot-slot"><span>${esc(s.placeholder)}</span></div>`
+              : `<img role="listitem" src="${esc(s.url)}" width="${s.width}" height="${s.height}" alt="${esc(s.alt)}" ${i > 1 ? 'loading="lazy"' : ''} decoding="async">`
+          )
           .join('\n        ')}
       </div>`
     : `<div class="placeholder-device" aria-hidden="true">${appIcon(app, 96)}<strong>${esc(app.name)}</strong><span>${esc(app.tagline)}</span></div>`;
@@ -229,16 +233,29 @@ ${body}
   });
 }
 
+// Optional per-app FAQ on the contact page: app.faq = [{ q, a }], a allows inline HTML.
+function faqList(app) {
+  if (!app.faq?.length) return '';
+  const items = app.faq
+    .map((f) => `<details><summary>${esc(f.q)}</summary><p>${rich(f.a, app)}</p></details>`)
+    .join('\n            ');
+  return `
+          <div class="faq" aria-label="${esc(app.name)} FAQ">
+            <h4>Frequently asked questions</h4>
+            ${items}
+          </div>`;
+}
+
 export function contactPage(ctx) {
   const { site, apps } = ctx;
   const mail = (subject) => `mailto:${site.email}?subject=${encodeURIComponent(subject)}`;
   const rows = apps
     .map(
-      (a) => `      <li class="contact-app" id="${a.slug}">
+      (a) => `      <li class="contact-app${a.faq?.length ? ' has-faq' : ''}" id="${a.slug}">
         ${appIcon(a, 48)}
         <div>
           <h3>${esc(a.name)}</h3>
-          <p><a href="${esc(`mailto:${a.email}?subject=${encodeURIComponent(a.name + ' Support')}`)}">Email ${esc(a.name)} support</a> · <a href="/${a.slug}/privacy">Privacy Policy</a> · <a href="/${a.slug}/terms">Terms of Use</a></p>
+          <p><a href="${esc(`mailto:${a.email}?subject=${encodeURIComponent(a.name + ' Support')}`)}">Email ${esc(a.name)} support</a> · <a href="/${a.slug}/privacy">Privacy Policy</a> · <a href="/${a.slug}/terms">Terms of Use</a></p>${faqList(a)}
         </div>
       </li>`
     )
