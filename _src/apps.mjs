@@ -324,12 +324,13 @@ export default [
         'radial-gradient(circle at top right, rgba(34, 211, 238, 0.24), transparent 34rem), linear-gradient(160deg, #0a3f4f 0%, #071626 45%, #070914 100%)',
     },
 
-    // Until each file exists in assets/apps/netgood/, a labeled placeholder slot is shown.
+    // Phone-framed PNGs with transparent corners, so no card border or radius.
+    framedScreenshots: true,
     screenshots: [
-      { file: 'screenshot-1.jpg', placeholder: 'Today score', alt: 'NetGood Today screen showing the daily score.' },
-      { file: 'screenshot-2.jpg', placeholder: 'Weekly plan', alt: 'NetGood stacked weekly planner.' },
-      { file: 'screenshot-3.jpg', placeholder: 'History', alt: 'NetGood History screen.' },
-      { file: 'screenshot-4.jpg', placeholder: 'Themes', alt: 'NetGood color themes.' },
+      { file: 'screenshot-1.png', alt: 'NetGood Today screen: daily score ring, Good, Resisted and Mistake buttons, and today’s log.' },
+      { file: 'screenshot-2.png', alt: 'NetGood stacked weekly planner, with today’s card showing tasks done and points earned.' },
+      { file: 'screenshot-3.png', alt: 'NetGood History: a month calendar of daily scores with monthly total, best day and good days.' },
+      { file: 'screenshot-4.png', alt: 'NetGood Settings in Dark Mode: daily goal, daily tasks and six color themes.' },
     ],
 
     features: [

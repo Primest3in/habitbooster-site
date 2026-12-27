@@ -138,7 +138,7 @@ ${cards}
 
 export function appPage(ctx, app) {
   const shots = app.screenshotList.length
-    ? `<div class="shots" style="--shots:${app.screenshotList.length}" role="list" aria-label="${esc(app.name)} screenshots">
+    ? `<div class="shots${app.framedScreenshots ? ' framed' : ''}" style="--shots:${app.screenshotList.length}" role="list" aria-label="${esc(app.name)} screenshots">
         ${app.screenshotList
           .map((s, i) =>
             s.placeholder
