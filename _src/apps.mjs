@@ -302,7 +302,7 @@ export default [
     tagline: 'Score your day. Become better daily.',
     eyebrow: 'Self-improvement app for iPhone',
     description:
-      'Log good deeds, resisted temptations and mistakes to score each day toward a goal, keep your streak, and plan your week. For iPhone with iOS 26 or later.',
+      'Log good deeds, resisted temptations and mistakes to score each day toward a goal, keep your streak, and plan your week. For iPhone with iOS 17 or later.',
     metaDescription:
       'NetGood is an iPhone app for self-improvement: score your day with good deeds, resisted temptations and mistakes, keep a streak, and plan your week.',
     appStoreUrl: '#', // Placeholder until App Store approval: replace with the real App Store link.
